@@ -8,6 +8,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0b1030">
 <meta name="robots" content="noindex">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
 <style>html,body{margin:0;height:100%;background:#0b1030;color:#ccd;font-family:-apple-system,sans-serif}
@@ -18,6 +19,6 @@ p{padding:40px 20px;text-align:center}</style></head><body>
 var EXEC='https://script.google.com/macros/s/AKfycbwT_Ma-vF95mj_khofur1RI2eIvHHMY7g_AKioaXsZ-lfOdgMQV72pQuEL6Uyt0mxXhJA/exec';
 var m=location.hash.match(/k=([0-9a-f]+)/), k=m?m[1]:null;
 try{ if(k) localStorage.setItem('s21k',k); else k=localStorage.getItem('s21k'); }catch(e){}
-if(k){ var f=document.createElement('iframe'); f.src=EXEC+'?k='+k; f.allow='clipboard-write'; document.body.appendChild(f); }
+if(k){ var f=document.createElement('iframe'); f.src=EXEC+'?k='+k+'&v='+Date.now(); f.allow='clipboard-write'; document.body.appendChild(f); }
 else document.body.innerHTML='<p>접근 키가 없는 주소입니다.<br>받은 전체 주소로 다시 열어 주세요.</p>';
 </script></body></html>
